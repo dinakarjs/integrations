@@ -10,13 +10,13 @@ requires-python = ">=3.11"
 license = "MIT"
 dependencies = [
     "agentrust-trace==0.11.0",
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
 ]
 
 [project.optional-dependencies]
 test = [
     "agentrust-trace-tests==0.6.2",
-    "pytest==9.1.1",
+    "pytest==9.2.0",
 ]
 
 [tool.setuptools]
