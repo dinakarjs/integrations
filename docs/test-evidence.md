@@ -75,3 +75,14 @@ framework/transitive distributions remain outside this receipt's observation.
 Version 1 receipts lack the command/log payload and are not accepted by this
 checker; retain them as historical observations and capture a fresh version 2
 receipt when current consistency is required.
+
+## Proposed additional framework receipts
+
+The Google ADK and LlamaIndex jobs use the existing released-framework test
+commands, with version 2 receipts and logs retained for 30 days. The checks
+run even after command failure. The LlamaIndex job additionally installs the
+hash-locked maintenance dependency needed by the recorder. Google ADK inherits
+TRACE from the first installation pass; its declared version matches that
+lock (0.11.0). LlamaIndex retains its existing exact interop requirements.
+The declaration must still be checked against the actual clean hosted run.
+This does not change compatibility floors, coverage tiers, or security gates.
